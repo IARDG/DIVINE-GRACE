@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>DIVINE GRACE | Fabrication & Civil Construction</title>
+  <meta name="description" content="DIVINE GRACE is a proprietorship firm based in Guwahati, Assam, specializing in canopy fabrication, tank fabrication, and civil construction works across North East India." />
+  <style>
+    body { margin: 0; font-family: Arial, Helvetica, sans-serif; line-height: 1.6; color: #222; }
+    header { background: #0b3c5d; color: #fff; padding: 20px 0; }
+    .container { width: 90%; max-width: 1100px; margin: auto; }
+    nav { display: flex; justify-content: space-between; align-items: center; }
+    nav a { color: #fff; text-decoration: none; margin-left: 15px; font-weight: bold; }
+    .hero { background: #f4f6f8; padding: 60px 0; }
+    .hero h1 { font-size: 36px; margin-bottom: 10px; }
+    .hero p { font-size: 18px; max-width: 700px; }
+    section { padding: 50px 0; }
+    h2 { color: #0b3c5d; margin-bottom: 20px; }
+    .services ul { list-style: square; padding-left: 20px; }
+    .clients span { display: inline-block; background: #eaeaea; padding: 10px 20px; margin: 5px; border-radius: 5px; font-weight: bold; }
+    .contact { background: #f4f6f8; }
+    footer { background: #0b3c5d; color: #fff; text-align: center; padding: 15px 0; font-size: 14px; }
+    .btn { display: inline-block; background: #0b3c5d; color: #fff; padding: 10px 20px; text-decoration: none; border-radius: 5px; margin-top: 10px; }
+  </style>
+</head>
+<body>
+
+<header>
+  <div class="container">
+    <nav>
+      <div style="display:flex;align-items:center;gap:10px;"><img src="logo.png" alt="DIVINE GRACE Logo" style="height:50px;"/><h2>DIVINE GRACE</h2></div>
+      <div>
+        <a href="#about">About</a>
+        <a href="#services">Services</a>
+        <a href="#clients">Clients</a>
+        <a href="#contact">Contact</a>
+      </div>
+    </nav>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="container">
+    <h1>Fabrication & Civil Construction Experts</h1>
+    <p>DIVINE GRACE is a proprietorship firm based in Guwahati, Assam, delivering high-quality canopy fabrication, tank fabrication, and civil construction works across North East India.</p>
+    <a href="#contact" class="btn">Get in Touch</a> <a href="https://wa.me/919864692617" class="btn" style="background:#25D366;">WhatsApp Us</a>
+  </div>
+</section>
+
+<section id="about">
+  <div class="container">
+    <h2>About Us</h2>
+    <p>DIVINE GRACE is a professionally managed proprietorship firm operating across North East India. We specialize in fabrication and civil construction works with a strong focus on safety, durability, and timely project execution.</p>
+    <p>We have extensive experience working on IOCL, BPCL, and HPCL retail outlets, LPG bottling plants, and industrial fabrication projects.</p>
+  </div>
+</section>
+
+<section id="services" class="services">
+  <div class="container">
+    <h2>Our Services</h2>
+    <ul>
+      <li>Canopy Fabrication for Fuel Retail Outlets</li>
+      <li>Tank Fabrication (Industrial & Commercial)</li>
+      <li>Civil Construction Works</li>
+      <li>Retail Outlet Construction & Maintenance</li>
+      <li>LPG Bottling Plant Works</li>
+      <li>Industrial & Structural Fabrication</li>
+    </ul>
+  </div>
+</section>
+
+<section id="gallery">
+  <div class="container">
+    <h2>Project Gallery</h2>
+    <p>Some of our completed and ongoing projects including retail outlets, fabrication works, and civil construction.</p>
+    <p><em>(Project photos can be added here anytime)</em></p>
+  </div>
+</section>
+
+<section id="clients" class="clients">
+  <div class="container">
+    <h2>Major Clients</h2>
+    <span>IOCL</span>
+    <span>BPCL</span>
+    <span>HPCL</span>
+  </div>
+</section>
+
+<section id="contact" class="contact">
+  <div class="container">
+    <h2>Contact Us</h2>
+    <p><strong>Location:</strong> Guwahati, Assam</p>
+    <iframe src="https://www.google.com/maps?q=Guwahati,Assam&output=embed" width="100%" height="300" style="border:0;margin-top:15px;" loading="lazy"></iframe>
+    <p><strong>Phone:</strong> 9864692617 / 9127058259 / 8638227734</p>
+    <p>For project inquiries, fabrication works, and civil construction requirements, feel free to contact us.</p>
+    <a href="tel:9864692617" class="btn">Call Now</a>
+  </div>
+</section>
+
+<footer>
+  <div class="container">
+    <p>© 2025 DIVINE GRACE. All Rights Reserved.</p>
+  </div>
+</footer>
+
+</body>
+</html>
